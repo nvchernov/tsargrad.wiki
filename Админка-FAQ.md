@@ -10,9 +10,11 @@
 # Использование
 
 Сгенерируйте элементы формы на основании вашей модели, формы будут подобраны на основании структуры таблицы
+
 `$ php artisan admin:model Foo/MyModel --columns="title,image,date,entries"`
 
 Добавляйте ссылку в меню (app/admin/menu.php)
+
 `Admin::menu(\Foo\Bar\Model::class)`
 
 Заходите в админку и наслаждайтесь.
