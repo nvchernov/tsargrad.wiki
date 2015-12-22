@@ -9,9 +9,9 @@
 
 # Использование
 
-$ php artisan admin:model "\Foo\MyModel" --title="My Model Title" --columns="title, image, date, entries"
+`$ php artisan admin:model "\Foo\MyModel" --title="My Model Title" --columns="title, image, date, entries"`
 
-$ php artisan admin:model Foo/MyModel --columns="title,image,date,entries"
+`$ php artisan admin:model Foo/MyModel --columns="title,image,date,entries"`
 
 # Аргументы
 **modelClass**
